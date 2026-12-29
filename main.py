@@ -23,7 +23,8 @@ async def cmd_start(message: Message):
 async def cmd_help(message: Message):
     await message.answer(
         f"/start - приветствует.\n"
-         "/help - список команд."
+         "/help - список команд.\n"
+         "/about - рассказывает о боте."
     )
 
 
